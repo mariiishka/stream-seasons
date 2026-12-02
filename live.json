@@ -1,27 +1,27 @@
 {
-  "updated": "2026-11-26T22:48:39.7582159Z",
+  "updated": "2026-12-01T00:01:50.9356563Z",
   "activeSeason": "hp",
   "seasons": {
     "hp": {
       "started": "2026-11-25T18:38:13.5153805Z",
       "teams": {
-        "gryffindor": 170,
-        "slytherin": 24,
-        "hufflepuff": 35,
-        "ravenclaw": 106
+        "gryffindor": 407,
+        "slytherin": 39,
+        "hufflepuff": 71,
+        "ravenclaw": 261
       },
       "members": {
         "mariiissshka": {
           "name": "mariiissshka",
           "team": "hufflepuff",
-          "points": 29,
+          "points": 49,
           "followed": false,
           "joined": "2026-11-25T18:38:13.5233601Z"
         },
         "holy_ava": {
           "name": "holy_ava",
           "team": "gryffindor",
-          "points": 156,
+          "points": 335,
           "followed": false,
           "joined": "2026-11-25T19:14:15.3564886Z"
         },
@@ -35,28 +35,28 @@
         "d4yzer_": {
           "name": "D4yZer_",
           "team": "ravenclaw",
-          "points": 79,
+          "points": 184,
           "followed": false,
           "joined": "2026-11-25T19:14:35.3225311Z"
         },
         "dampstone": {
           "name": "dampstone",
           "team": "ravenclaw",
-          "points": 27,
+          "points": 75,
           "followed": false,
           "joined": "2026-11-25T19:25:08.1228961Z"
         },
         "d00mka": {
           "name": "D00Mka",
           "team": "slytherin",
-          "points": 1,
+          "points": 8,
           "followed": false,
           "joined": "2026-11-25T19:44:27.7727562Z"
         },
         "lu1xxx1ury": {
           "name": "lu1xxx1ury",
           "team": "gryffindor",
-          "points": 14,
+          "points": 34,
           "followed": false,
           "joined": "2026-11-25T20:15:24.0826716Z"
         },
@@ -70,7 +70,7 @@
         "x1dore": {
           "name": "x1dore",
           "team": "hufflepuff",
-          "points": 6,
+          "points": 22,
           "followed": false,
           "joined": "2026-11-26T20:26:33.1721422Z"
         },
@@ -80,6 +80,34 @@
           "points": 2,
           "followed": false,
           "joined": "2026-11-26T22:46:01.1022900Z"
+        },
+        "l0ok_at_me": {
+          "name": "L0ok_At_Me",
+          "team": "ravenclaw",
+          "points": 2,
+          "followed": false,
+          "joined": "2026-11-27T21:57:44.7419380Z"
+        },
+        "crymory_": {
+          "name": "crymory_",
+          "team": "gryffindor",
+          "points": 28,
+          "followed": false,
+          "joined": "2026-11-30T20:46:27.8471443Z"
+        },
+        "danielauf444": {
+          "name": "danielauf444",
+          "team": "slytherin",
+          "points": 8,
+          "followed": false,
+          "joined": "2026-11-30T22:13:59.0128663Z"
+        },
+        "vacaonlma": {
+          "name": "vacaonlma",
+          "team": "gryffindor",
+          "points": 10,
+          "followed": true,
+          "joined": "2026-11-30T22:18:50.3781358Z"
         }
       }
     }
