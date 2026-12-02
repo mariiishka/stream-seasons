@@ -1,28 +1,32 @@
 {
-  "updated": "2026-12-01T00:01:50.9356563Z",
+  "updated": "2026-12-02T02:30:00.7470876Z",
   "activeSeason": "hp",
   "seasons": {
     "hp": {
       "started": "2026-11-25T18:38:13.5153805Z",
       "teams": {
-        "gryffindor": 407,
+        "gryffindor": 411,
         "slytherin": 39,
-        "hufflepuff": 71,
+        "hufflepuff": 94,
         "ravenclaw": 261
       },
       "members": {
         "mariiissshka": {
           "name": "mariiissshka",
           "team": "hufflepuff",
-          "points": 49,
+          "points": 72,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-25T18:38:13.5233601Z"
         },
         "holy_ava": {
           "name": "holy_ava",
           "team": "gryffindor",
-          "points": 335,
+          "points": 339,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-25T19:14:15.3564886Z"
         },
         "res1den7ded": {
@@ -30,6 +34,8 @@
           "team": "slytherin",
           "points": 10,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-25T19:14:28.3710516Z"
         },
         "d4yzer_": {
@@ -37,6 +43,8 @@
           "team": "ravenclaw",
           "points": 184,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-25T19:14:35.3225311Z"
         },
         "dampstone": {
@@ -44,6 +52,8 @@
           "team": "ravenclaw",
           "points": 75,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-25T19:25:08.1228961Z"
         },
         "d00mka": {
@@ -51,6 +61,8 @@
           "team": "slytherin",
           "points": 8,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-25T19:44:27.7727562Z"
         },
         "lu1xxx1ury": {
@@ -58,6 +70,8 @@
           "team": "gryffindor",
           "points": 34,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-25T20:15:24.0826716Z"
         },
         "d1oxygen": {
@@ -65,6 +79,8 @@
           "team": "slytherin",
           "points": 11,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-25T21:43:50.9677286Z"
         },
         "x1dore": {
@@ -72,6 +88,8 @@
           "team": "hufflepuff",
           "points": 22,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-26T20:26:33.1721422Z"
         },
         "twist_xdd": {
@@ -79,6 +97,8 @@
           "team": "slytherin",
           "points": 2,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-26T22:46:01.1022900Z"
         },
         "l0ok_at_me": {
@@ -86,6 +106,8 @@
           "team": "ravenclaw",
           "points": 2,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-27T21:57:44.7419380Z"
         },
         "crymory_": {
@@ -93,6 +115,8 @@
           "team": "gryffindor",
           "points": 28,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-30T20:46:27.8471443Z"
         },
         "danielauf444": {
@@ -100,6 +124,8 @@
           "team": "slytherin",
           "points": 8,
           "followed": false,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-30T22:13:59.0128663Z"
         },
         "vacaonlma": {
@@ -107,6 +133,8 @@
           "team": "gryffindor",
           "points": 10,
           "followed": true,
+          "duelWins": 0,
+          "duelLosses": 0,
           "joined": "2026-11-30T22:18:50.3781358Z"
         }
       }
